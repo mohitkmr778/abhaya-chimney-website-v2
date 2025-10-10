@@ -159,7 +159,7 @@ If you have any questions, concerns, or requests regarding your personal informa
                             </li>
                             <li>
                                 Substitution: In case of the unavailability
-                                of...
+                                of..
                             </li>
                         </ol>
                     </li>
